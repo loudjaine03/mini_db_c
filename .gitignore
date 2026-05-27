@@ -1,0 +1,7 @@
+minidb
+*.o
+data/*.db
+data/*.tmp
+tests/output.csv
+.DS_Store
+.vscode/
